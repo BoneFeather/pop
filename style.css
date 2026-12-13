@@ -4,3 +4,7 @@ h1 {
     font-size : xx-large;
     color : #D43D30;
 }
+
+.post {
+    border: 1px solid black;
+} 
