@@ -1,10 +1,43 @@
+body{
+    margin: 0px;
+}
+
+main{
+    margin: 10px;
+}
+
 h1 {
     font-family : Verdana;
     font-weight : bold;
     font-size : xx-large;
     color : #D43D30;
+    text-align: center;
 }
 
 .post {
-    border: 1px solid black;
+    border: .1px solid black;
 } 
+
+.navbar ul {
+    list-style-type: none;
+    background-color: #a69b9b;
+    padding: 0px;
+    margin: 15px;
+    overflow: hidden;
+}
+
+.navbar a{
+    color: rgb(56, 71, 122);
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover{
+    background-color:#666060;
+}
+
+.navbar li{
+    float: left;
+}
