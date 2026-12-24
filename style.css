@@ -47,7 +47,7 @@ h1 {
     margin: 0px;
 }
 
-.new_post{
+#new_post{
     position: fixed;
     bottom: 30px;
     right: 30px;
