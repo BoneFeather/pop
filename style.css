@@ -20,7 +20,7 @@ h1 {
 
 .navbar ul {
     list-style-type: none;
-    background-color: #a69b9b;
+    background-color: #8d8484;
     padding: 0px;
     margin: 15px;
     overflow: hidden;
@@ -40,4 +40,15 @@ h1 {
 
 .navbar li{
     float: left;
+}
+
+.post {
+    padding: 10px;
+    margin: 0px;
+}
+
+.new_post{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
 }
